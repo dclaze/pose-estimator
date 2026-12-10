@@ -1,0 +1,16 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "Sa-QWSBBPA3k1SlXA5IGI"
+uri = "file://generated-artifacts/AR-Music-Game-Source-Export.txt"
+type = "text"
+title = "AR Music Game — Source Export"
+description = "One downloadable text bundle containing 96 project files, including source, configuration, package lockfile, and binary assets encoded as Base64. Includes a restore script and startup instructions."
+logical_id = "44a73390-ca82-4aac-8f04-693c21042e38"
+content_hash = "sha256:33c92859135b116dc65f577a329b9e9bdc06fa4e157bebb01823f11095b2cb7a"
+size = 2495688
+mtime_ms = 1796867239993
+storage_uri = "gcs://replit-rams-assets-kirk/rams/assets/repl:6bc9515e-e70d-4da6-a189-266bd4a61fd3/44a73390-ca82-4aac-8f04-693c21042e38/33bf1632-a5b7-4a76-a8ad-04afc86c346a"
+storage_version_token = "1796867254140943"
+content_type = "text/plain"
